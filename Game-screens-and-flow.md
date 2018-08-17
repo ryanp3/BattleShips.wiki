@@ -7,7 +7,7 @@ To main menu: Wait until intro finishes
 
 Main menu
 
-[Imgur](https://i.imgur.com/2oTe5XF.png)
+![](https://i.imgur.com/2oTe5XF.png)
 
 To game: Press Play
 To high scores: Press Scores
