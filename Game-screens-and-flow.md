@@ -14,20 +14,20 @@ To high scores: Press Scores
 
 Game setup
 
-[Imgur](https://i.imgur.com/usuTb0D.png)
+![](https://i.imgur.com/usuTb0D.png)
 
 To main game: Press Next
 To menu: Press Quit
 
 Main game
 
-[img]https://i.imgur.com/zoWQFw3.png[/img]
+![](https://i.imgur.com/zoWQFw3.png)
 
 To menu: Press Quit
 
 High scores
 
-[Imgur](https://i.imgur.com/CFSMQQw.png)
+![](https://i.imgur.com/CFSMQQw.png)
 
 To game: Press Try again
 To menu: Press Quit
