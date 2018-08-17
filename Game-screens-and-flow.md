@@ -1,10 +1,5 @@
 Show the basic screens of the game and how a player can get between each. For example, show the intro/splash screen, main menu, options, in-game, high-score, closing credits, etc
 
-Intro screen
-
-
-To main menu: Wait until intro finishes
-
 Main menu
 
 ![](https://i.imgur.com/2oTe5XF.png)
@@ -29,5 +24,5 @@ High scores
 
 ![](https://i.imgur.com/CFSMQQw.png)
 
-To game: Press Try again
+To game: Press Replay
 To menu: Press Quit
