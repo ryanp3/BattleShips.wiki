@@ -1,2 +1,2 @@
-Assets
+[Assets](Assets.md)
 Game Screens
