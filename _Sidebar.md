@@ -1,5 +1,5 @@
-[Code files](Code-files.md)
+[Code files](Code-files)
 
-[Current Documentation](Current-Code-Documentation.md)
+[Current Documentation](Current-Code-Documentation)
 
-[Extension Ideas](Extension-Ideas.md)
+[Extension Ideas](Extension-Ideas)
