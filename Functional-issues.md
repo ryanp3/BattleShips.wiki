@@ -1,0 +1,7 @@
+Position is not correct: When trying to place a ship on the game board, position is not defined properly. Eg: choosing to place ship at 3,3 but appears at 1,1.
+The game does not identify the correct places of other ships as well, because of the above issue.
+
+Play button: Sometimes the play button does not work.
+
+Randomise sometimes generates errors: Randomise does not always generate a valid ship arrangement causing the play button to disappear
+Sometimes errors will display when randomising, but the arrangement appears valid and the player is able to continue
