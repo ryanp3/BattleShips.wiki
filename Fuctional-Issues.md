@@ -1,1 +1,0 @@
-This page is for documenting functional issues found in the code.
