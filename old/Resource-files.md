@@ -2,7 +2,7 @@ Unused files marked in bold
 
 Resources/
 * Highscores.txt: Stores high scores
-* SwinGame.icns: **Unus**ed**
+* SwinGame.icns: **Unused**
 * SwinGame.ico: **Unused**
 
 Resources/sounds/
@@ -17,7 +17,7 @@ Resources/sounds/
 * Winner.wav: Plays when player wins
 
 Resources/panels/
-* FileDialog.txt:** Unused**
+* FileDialog.txt:**Unused**
 
 Resources/bundles/
 * FileDialog.txt: **Unused**
