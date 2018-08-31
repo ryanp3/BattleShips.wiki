@@ -1,7 +1,9 @@
+Unused files marked in bold
+
 Resources/
 * Highscores.txt: Stores high scores
-* SwinGame.icns: Unused
-* SwinGame.ico: Unused
+* SwinGame.icns: **Unus**ed**
+* SwinGame.ico: **Unused**
 
 Resources/sounds/
 * Error.wav: Plays when player attempts to deploy on tile that already has ship
@@ -9,27 +11,27 @@ Resources/sounds/
 * Horrordrone.mp3: Background music
 * Lose.wav: Plays when player loses
 * Sink.wav: Plays when a ship sinks
-* SwinGameStart.ogg: Unused
-* SwinGameStart.wav: Unused
+* SwinGameStart.ogg: **Unused**
+* SwinGameStart.wav: **Unused**
 * Watershot.wav: Plays when player/AI hits water
 * Winner.wav: Plays when player wins
 
 Resources/panels/
-* FileDialog.txt: Unused
+* FileDialog.txt:** Unused**
 
 Resources/bundles/
-* FileDialog.txt: Unused
-* Splash.txt: Unused
+* FileDialog.txt: **Unused**
+* Splash.txt: **Unused**
 
 Resources/animations/
 * Splash.txt: Splash and explosion animation
-* Startup.txt: SwinGame intro animation, unused
+* Startup.txt: **Unused**
 
 Resources/fonts/
 * Arial.ttf: Used on loading bar
 * Cour.ttf: Used for in game messages and high scores
 * Ffaccess.ttf: Used for menu items
-* Maven_pro_regular.ttf: Unused
+* Maven_pro_regular.ttf: **Unused**
 
 Resources/images/
 * Deploy.png: Deployment background
@@ -40,13 +42,13 @@ Resources/images/
 * Deploy_randomize_button.png: Deployment screen randomize button
 * Discover.jpg: Battle screen background
 * Explosion.png: Explosion animation
-* fdFile.png: Unused
-* fdFolder.png: Unused
-* FileDialog_Active.png: Unused
-* FileDialog_Background.png: Unused
-* FileDialog_Inactive.png: Unused
-* FileDialog_Scroll.png: Unused
-* FileDialog_ScrollSmall.png: Unused
+* fdFile.png: **Unused**
+* fdFolder.png: **Unused**
+* FileDialog_Active.png: **Unused**
+* FileDialog_Background.png: **Unused**
+* FileDialog_Inactive.png: **Unused**
+* FileDialog_Scroll.png: **Unused**
+* FileDialog_ScrollSmall.png: **Unused**
 * Loader_empty.png: Startup load bar empty
 * Loader_full.png: Startup load bar full
 * Main_page.jpg: Menu screen background
@@ -62,6 +64,6 @@ Resources/images/
 * Ship_deploy_vert5.png: Aircraft carrier vertical
 * Splash.png: Splash animation
 * SplashBack.png: Loading screen background
-* Swinburne.jpg: Unused
-* SwinGameAni.jpg: Unused
-* SwinGameAni.png: Unused
+* Swinburne.jpg: **Unused**
+* SwinGameAni.jpg: **Unused**
+* SwinGameAni.png: **Unused**
