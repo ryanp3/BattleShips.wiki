@@ -5,3 +5,7 @@ Play button: Sometimes the play button does not work.
 
 Randomise sometimes generates errors: Randomise does not always generate a valid ship arrangement causing the play button to disappear
 Sometimes errors will display when randomising, but the arrangement appears valid and the player is able to continue
+
+# Fixes for converted code
+* Needs namespace declaration in files.
+* Needs links to libraries in files.
