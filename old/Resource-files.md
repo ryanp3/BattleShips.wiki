@@ -6,6 +6,7 @@ Resources/
 * SwinGame.ico: **Unused**
 
 Resources/sounds/
+**MISSING FILE: siren.wav needed by GameResources.src but missing***
 * Error.wav: Plays when player attempts to deploy on tile that already has ship
 * Hit.wav: Plays when player/AI hits ship
 * Horrordrone.mp3: Background music
@@ -65,5 +66,5 @@ Resources/images/
 * Splash.png: Splash animation
 * SplashBack.png: Loading screen background
 * Swinburne.jpg: **Unused**
-* SwinGameAni.jpg: **Unused**
+* SwinGameAni.jpg: Part of loading screen animation
 * SwinGameAni.png: **Unused**
