@@ -6,7 +6,7 @@ Resources/
 * SwinGame.ico: **Unused**
 
 Resources/sounds/
-**MISSING FILE: siren.wav needed by GameResources.src but missing***
+**MISSING FILE: siren.wav needed by GameResources.src but missing**
 * Error.wav: Plays when player attempts to deploy on tile that already has ship
 * Hit.wav: Plays when player/AI hits ship
 * Horrordrone.mp3: Background music
