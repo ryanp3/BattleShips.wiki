@@ -8,6 +8,10 @@ Sometimes errors will display when randomising, but the arrangement appears vali
 
 AddExplosion uses animation for splash, not explosion.
 
+Difficulty: Easy difficulty behaves as if on hard due to bug with case statement in GameController.vb
+
 # Fixes for converted code
 * Needs namespace declaration in files.
 * Needs links to libraries in files.
+* Foreach loops lack variable type.
+* SwinGame keycodes are incorrect for C# library
