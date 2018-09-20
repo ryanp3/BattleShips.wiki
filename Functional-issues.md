@@ -16,8 +16,3 @@ The vertical ship direction button becomes unclickable once the other direction 
 
 A file named siren.wav is loaded by GameResources, but is missing from the data. [FIXED]
 
-# Fixes for converted code
-* Needs namespace declaration in files.
-* Needs links to libraries in files.
-* Foreach loops lack variable type.
-* SwinGame keycodes are incorrect for C# library
