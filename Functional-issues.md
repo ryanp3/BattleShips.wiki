@@ -10,7 +10,7 @@ AddExplosion uses animation for splash, not explosion. [FIXED]
 
 Difficulty: Easy difficulty behaves as if on hard due to bug with case statement in GameController.vb [FIXED]
 
-Shot count: Game counts your shot even if you click on a tile that generates "already shot" error [FIXED]
+Shot count: Game counts your shot even if you click on a tile that generates "already shot" error
 
 The vertical ship direction button becomes unclickable once the other direction button has been clicked. The click area appears to instead affect the ship placement despite being off the deployment board.
 
