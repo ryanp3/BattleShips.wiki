@@ -8,7 +8,7 @@ Sometimes errors will display when randomising, but the arrangement appears vali
 
 AddExplosion uses animation for splash, not explosion. [FIXED]
 
-Difficulty: Easy difficulty behaves as if on hard due to bug with case statement in GameController.vb
+Difficulty: Easy difficulty behaves as if on hard due to bug with case statement in GameController.vb [FIXED]
 
 Shot count: Game counts your shot even if you click on a tile that generates "already shot" error [FIXED]
 
