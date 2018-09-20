@@ -1,5 +1,5 @@
 Position is not correct: When trying to place a ship on the game board, position is not defined properly. Eg: choosing to place ship at 3,3 but appears at 1,1.
-The game does not identify the correct places of other ships as well, because of the above issue.
+The game does not identify the correct places of other ships as well, because of the above issue. [FIXED].
 
 Play button: Sometimes the play button does not work.
 
