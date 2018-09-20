@@ -4,7 +4,7 @@ The game does not identify the correct places of other ships as well, because of
 Play button: Sometimes the play button does not work.
 
 Randomise sometimes generates errors: Randomise does not always generate a valid ship arrangement causing the play button to disappear
-Sometimes errors will display when randomising, but the arrangement appears valid and the player is able to continue
+Sometimes errors will display when randomising, but the arrangement appears valid and the player is able to continue[NEEDS TESTING]
 
 AddExplosion uses animation for splash, not explosion. [FIXED]
 
