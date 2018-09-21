@@ -16,3 +16,4 @@ The vertical ship direction button becomes unclickable once the other direction 
 
 A file named siren.wav is loaded by GameResources, but is missing from the data. [FIXED]
 
+Animations play sound but no animation is displayed
